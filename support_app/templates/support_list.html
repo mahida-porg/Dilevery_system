@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>List of Drivers</h1>
+<ul>
+    {% for Driversw in Drivers %}
+    <li>{{Driversw.name}}</li>
+        <li>{{Driversw.name}}</li>
+        <li>{{Driversw.surname}}</li>
+        <li>{{Driversw.address}}</li>
+        <li>{{Driversw.phone}}</li>
+        <li>{{Driversw.email}}</li>
+        <li>{{Driversw.joined_on}}</li>
+    {% endfor %}
+
+</ul>
+</body>
+</html>
